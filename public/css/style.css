@@ -1,0 +1,105 @@
+.indexImage {
+  display: flex;
+  justify-content: center;
+}
+.indexH1 {
+  display: flex;
+  justify-content: center;
+}
+
+body {
+  background-color: #fad7e5;
+}
+
+.indexH1 h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 100px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  width: 160px;
+  text-align: center;
+  margin: auto;
+  white-space: nowrap;
+  padding-bottom: 13px;
+}
+
+.indexButton {
+  appearance: none;
+  border: 1px solid rgba(27, 31, 35, 0.15);
+  border-radius: 6px;
+  box-shadow:
+    rgba(27, 31, 35, 0.04) 0 1px 0,
+    rgba(255, 255, 255, 0.25) 0 1px 0 inset;
+  box-sizing: border-box;
+  color: #24292e;
+  cursor: pointer;
+  display: inline-block;
+  font-family:
+    -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  list-style: none;
+  padding: 6px 16px;
+  position: relative;
+  transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+  white-space: nowrap;
+  word-wrap: break-word;
+}
+
+.indexButton:disabled {
+  background-color: #fafbfc;
+  border-color: rgba(27, 31, 35, 0.15);
+  color: #959da5;
+  cursor: default;
+}
+
+.indexButton:active {
+  background-color: #edeff2;
+  box-shadow: rgba(225, 228, 232, 0.2) 0 1px 0 inset;
+  transition: none 0s;
+}
+
+.indexButton:focus {
+  outline: 1px transparent;
+}
+
+.indexButton:before {
+  display: none;
+}
+
+.indexButton:-webkit-details-marker {
+  display: none;
+}
+
+.signInForm {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  font-size: large;
+}
+
+.registerForm {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  font-size: large;
+}
+
+.aboutList {
+  margin-left: 100px;
+}
+
+.aboutText {
+  margin-right: 100px;
+  margin-left: 100px;
+  padding-right: 100px;
+  padding-left: 100px;
+}

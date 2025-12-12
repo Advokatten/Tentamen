@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Registrer</title>
+  </head>
+  <body>
+    <div class="indexButton">
+      <button onclick="location.href = '/'">Hjem</button>
+      <button onclick="location.href = '/signIn'">Log inn</button>
+      <button onclick="location.href = '/about'">Om oss</button>
+    </div>
+    <div class="indexH1">
+      <h1>Opprett bruker</h1>
+    </div>
+    <div class="registerForm">
+      <form method="post">
+        <label for="">Fornavn</label>
+        <input type="text" name="first_name" required />
+        <br />
+        <br />
+        <label for="">Etternavn</label>
+        <input type="text" name="last_name" required />
+        <br />
+        <br />
+        <label for="">E-post</label>
+        <input type="email" name="email" required />
+        <br />
+        <br />
+        <label for="">Passord</label>
+        <input type="password" name="password" required />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
